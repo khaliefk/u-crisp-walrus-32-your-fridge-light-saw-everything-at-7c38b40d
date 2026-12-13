@@ -1,8 +1,8 @@
 # Your Fridge Light Saw Everything at 3 A.M.
 
-![make.fun](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d.svg)
-![rank](https://make.fun/badge/khaliefk/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/rank.svg)
-![reward](https://make.fun/badge/khaliefk/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/reward.svg)
+[![make.fun](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/khaliefk/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/leaderboard)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/khaliefk/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
 
 Entry for the make.fun bounty "Your Fridge Light Saw Everything at 3 A.M.":
 one line of 160 characters or fewer, spoken by the fridge light at 3 a.m.,
