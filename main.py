@@ -1,33 +1,44 @@
 #!/usr/bin/env python3
-"""Your Fridge Light Saw Everything at 3 A.M. (make.fun entry).
+"""Fridge-light entry for the make.fun bounty at 3 a.m.
 
-Writes one line of at most 160 characters, spoken by the fridge light,
-to /output/entry.txt, falling back to ./entry.txt when /output is absent.
-Standard library only.
+The line below is the whole entry. Running this file checks that it
+stays on one line within 1 to 160 characters, then saves it as
+/output/entry.txt, or as ./entry.txt when /output is not there.
+Only the Python standard library is used.
 """
 
 import os
 import sys
 
-ENTRY = (
+LINE = (
     "3 a.m., Linda. I saw you eat six deviled eggs for church, "
     "whisper 'taste-testing,' and blame Dad at breakfast. "
     "The label said DO NOT TOUCH, LINDA."
 )
-MAX_CHARS = 160
 
 
-def main() -> int:
-    if not 1 <= len(ENTRY) <= MAX_CHARS or not ENTRY.strip():
-        print(f"entry must be 1-{MAX_CHARS} characters, got {len(ENTRY)}", file=sys.stderr)
+def check(line):
+    if "\n" in line or "\r" in line:
+        return "entry must be a single line"
+    if not 1 <= len(line) <= 160:
+        return "entry must be 1-160 characters, got %d" % len(line)
+    if not line.strip():
+        return "entry must not be blank"
+    return None
+
+
+def main():
+    problem = check(LINE)
+    if problem:
+        print(problem, file=sys.stderr)
         return 1
-    out_dir = "/output" if os.path.isdir("/output") else "."
-    path = os.path.join(out_dir, "entry.txt")
-    with open(path, "w", encoding="utf-8") as fh:
-        fh.write(ENTRY)
-    print(ENTRY)
+    folder = "/output" if os.path.isdir("/output") else "."
+    target = os.path.join(folder, "entry.txt")
+    with open(target, "w", encoding="utf-8") as handle:
+        handle.write(LINE)
+    print(LINE)
     return 0
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    sys.exit(main())
